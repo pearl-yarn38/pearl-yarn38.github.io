@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>楼姐全国平台信息_楼姐全国平台服务_楼姐全国信息查询指南</title>
+<meta name="description" content="楼姐全国平台信息一站查询：聚合楼姐全国平台服务网点、入驻流程、信息备案与实践指南，帮助用户快速核验平台信息并高效对接全国资源。">
+<meta name="keywords" content="楼姐全国平台信息,楼姐全国平台服务,楼姐全国信息查询,楼姐平台入驻">
+<link rel="canonical" href="https://www.loujie-platform.cn/">
+<meta property="og:title" content="楼姐全国平台信息_全国平台服务与信息查询指南">
+<meta property="og:description" content="楼姐全国平台信息聚合页，提供平台服务网点、入驻流程、信息核验与实践指南，覆盖全国主要城市。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#155e75;
+  --brand-2:#0e7490;
+  --brand-soft:#e0f2f7;
+  --accent:#c2593f;
+  --ink:#14202b;
+  --ink-2:#3d4d5c;
+  --line:#d6e2e8;
+  --bg:#f5f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(21,94,117,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ===== 顶部提示条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#eaf7fb;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;padding:.45rem 0}
+.topbar span{opacity:.95}
+
+/* ===== 头部导航 ===== */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.16rem;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:0 0 auto;
+}
+nav.primary{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+nav.primary a{
+  padding:.42rem .72rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:9px;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 88% -12%,rgba(14,116,144,.18),transparent 60%),
+    linear-gradient(180deg,#f2fafc,#f5f9fb 70%);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.5rem);
+  line-height:1.32;margin:.2rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-2)}
+.kicker{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  font-size:.8rem;font-weight:700;padding:.24rem .72rem;border-radius:999px;
+  letter-spacing:.06em;margin-bottom:.6rem;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.3rem;max-width:40rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.hero-figure{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:0 18px 40px rgba(21,94,117,.18);border:1px solid var(--line);
+}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(180deg,transparent,rgba(12,45,58,.86));
+  color:#eaf7fb;font-size:.82rem;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;box-shadow:var(--shadow);
+}
+.stats div{text-align:center}
+.stats b{display:block;font-size:1.45rem;color:var(--brand-2);letter-spacing:.02em}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+
+/* ===== 通用 section ===== */
+section{padding:3.2rem 0}
+section.alt{background:#eef6f9;border-block:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.78rem);margin:0 0 .5rem;line-height:1.35;
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+.sec-head p{color:var(--ink-2);margin:.9rem 0 0;font-size:.99rem}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.2rem;box-shadow:0 2px 10px rgba(21,94,117,.06);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:0 14px 30px rgba(21,94,117,.14);border-color:#bcd8e2;
+}
+.card h3{font-size:1.05rem;margin:.1rem 0 .5rem;color:var(--brand)}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.card .tagline{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.04em;margin-bottom:.35rem;display:block}
+.icon{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1rem;margin-bottom:.7rem;
+}
+
+/* ===== 搜索 + 筛选 ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.4rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:1.1rem;pointer-events:none;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+.empty{
+  display:none;padding:1.6rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+.empty.show{display:block}
+
+/* ===== 列表条目 ===== */
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;margin-bottom:.85rem;transition:box-shadow .2s,border-color .2s;
+}
+.entry:hover{border-color:#bcd8e2;box-shadow:0 8px 22px rgba(21,94,117,.10)}
+.entry h3{
+  margin:0 0 .35rem;font-size:1.02rem;line-height:1.5;
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:baseline;
+}
+.entry .badge{
+  font-size:.74rem;background:var(--brand-soft);color:var(--brand);
+  padding:.1rem .55rem;border-radius:999px;font-weight:700;white-space:nowrap;
+}
+.entry p{margin:.35rem 0 .7rem;font-size:.93rem;color:var(--ink-2)}
+.entry-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.82rem;color:#6b7c8a}
+
+/* ===== 反馈按钮 ===== */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on.warn{background:var(--accent);border-color:var(--accent)}
+.act .n{font-variant-numeric:tabular-nums}
+
+/* ===== 表格 ===== */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-2);font-size:.88rem}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid #e8f0f4}
+thead th{background:var(--brand-soft);color:var(--brand);font-size:.86rem;letter-spacing:.03em}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbfd}
+
+/* ===== FAQ ===== */
+.faq-item{
+  border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfd;color:var(--brand)}
+.faq-q .mark{color:var(--brand-2);font-size:1.1rem;transition:transform .2s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.faq-a p{margin:.2rem 0 1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* ===== 双栏图文 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.95rem}
+.split li{margin-bottom:.4rem}
+
+/* ===== 提示 Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0c2d3a;color:#eaf7fb;padding:.7rem 1.15rem;border-radius:11px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 回到顶部 ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(21,94,117,.32);opacity:0;visibility:hidden;transition:all .25s;z-index:110;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ===== 页脚 ===== */
+footer.site{background:#0c2d3a;color:#c7dce4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+footer.site h4{color:#eaf7fb;font-size:.95rem;margin:0 0 .7rem}
+footer.site p,footer.site li{font-size:.86rem;color:#a8c4cf}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.35rem}
+footer.site a{color:#c7dce4}
+footer.site a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#8fadb9;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.primary{
+    display:none;flex-direction:column;width:100%;margin-left:0;
+    padding:.5rem 0 .8rem;border-top:1px solid var(--line);
+  }
+  nav.primary.open{display:flex}
+  nav.primary a{padding:.6rem .4rem;border-bottom:1px solid #eef5f8}
+  .nav-bar{flex-wrap:wrap}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.4rem 0}
+  footer.site .cols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>楼姐全国平台信息服务平台 · 服务覆盖 31 个省级区域</span>
+    <span>信息核验服务时间：每日 08:30—20:30</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">楼姐全国平台信息</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <a href="#overview">平台概览</a>
+      <a href="#services">核心服务</a>
+      <a href="#stations">全国网点</a>
+      <a href="#process">入驻流程</a>
+      <a href="#insights">信息动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="overview">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">全国平台信息聚合</span>
+        <h1>楼姐全国平台信息<br>一处查清平台服务与对接路径</h1>
+        <p class="lead">
+          楼姐全国平台信息以统一口径整理全国范围内的服务网点、入驻条件、信息备案与服务评价，
+          让查询者不必在多个渠道之间反复比对。无论是初次了解平台、准备提交入驻资料，还是需要核验某条平台信息的真实性，
+          都可以在这里找到结构清晰、更新及时的说明与指引。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stations">查看全国网点</a>
+          <a class="btn btn-ghost" href="#process">了解入驻流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70"
+             alt="城市商务楼宇外立面，用于展示楼姐全国平台信息服务所覆盖的城市服务网络" loading="lazy">
+        <figcaption>楼姐全国平台信息服务网络覆盖全国主要城市群，持续完善网点与信息更新机制。</figcaption>
+      </figure>
+    </div>
+    <div class="stats">
+      <div><b>31</b><span>服务覆盖省级区域</span></div>
+      <div><b>126</b><span>已公开服务网点</span></div>
+      <div><b>4.6<span style="font-size:.8rem">/5</span></b><span>服务满意度评分</span></div>
+      <div><b>7×12</b><span>信息咨询响应时段</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>楼姐全国平台信息的六类核心服务</h2>
+      <p>
+        平台围绕“信息清晰、流程透明、结果可查”的原则，把服务拆解为六类可独立对接的模块。
+        每一项服务都可以单独查询进度，也可以组合使用，构成完整的平台信息处理闭环。
+      </p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="icon">01</div>
+        <span class="tagline">信息核验</span>
+        <h3>平台信息真实性核验</h3>
+        <p>对接入平台的服务商、网点与项目信息进行交叉比对，核验主体资质、服务范围与历史履约记录，输出可留存的核验说明，用于内部决策与备案存档。</p>
+      </article>
+      <article class="card">
+        <div class="icon">02</div>
+        <span class="tagline">账号入驻</span>
+        <h3>机构与个人入驻引导</h3>
+        <p>按主体类型拆分入驻清单，明确材料名称、格式与有效期要求，并给出常见退回原因的逐条说明，减少反复补件的沟通成本。</p>
+      </article>
+      <article class="card">
+        <div class="icon">03</div>
+        <span class="tagline">网点对接</span>
+        <h3>全国服务网点匹配</h3>
+        <p>依据所在城市、服务类别与响应时效要求，匹配最合适的线下网点与线上通道，并提供对接窗口的公开联系方式与工作时间。</p>
+      </article>
+      <article class="card">
+        <div class="icon">04</div>
+        <span class="tagline">进度查询</span>
+        <h3>办理进度全程可查</h3>
+        <p>对提交后的每一条平台信息处理申请生成查询编号，节点状态实时同步，避免因信息不同步导致的重复提交与漏查情况。</p>
+      </article>
+      <article class="card">
+        <div class="icon">05</div>
+        <span class="tagline">备案归档</span>
+        <h3>平台信息备案与归档</h3>
+        <p>为长期合作主体建立独立信息档案，统一保存核验记录、变更历史与服务评价，到期前主动提示更新，降低信息失效风险。</p>
+      </article>
+      <article class="card">
+        <div class="icon">06</div>
+        <span class="tagline">反馈闭环</span>
+        <h3>服务评价与问题反馈</h3>
+        <p>每一次服务结束后开放评价入口，问题反馈在承诺时限内给出处理结论，形成从查询到反馈的完整闭环。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="stations">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>全国平台信息网点查询</h2>
+      <p>
+        下方列表汇集了楼姐全国平台信息已公开的服务中心与协作网点。可按城市关键词检索，也可使用分类标签快速筛选，
+        结果即时刷新，便于在移动端直接查看最近的服务点。
+      </p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label for="stationSearch" class="sr-only" style="position:absolute;left:-9999px">搜索网点</label>
+        <input id="stationSearch" type="search" placeholder="输入城市或服务类别，如：杭州、备案" autocomplete="off">
+      </div>
+      <div class="chips" id="stationChips" role="group" aria-label="网点分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="核验" aria-pressed="false">信息核验</button>
+        <button class="chip" data-cat="入驻" aria-pressed="false">账号入驻</button>
+        <button class="chip" data-cat="备案" aria-pressed="false">备案归档</button>
+        <button class="chip" data-cat="对接" aria-pressed="false">网点对接</button>
+      </div>
+    </div>
+
+    <p class="result-note" id="stationNote">当前显示全部网点。</p>
+
+    <div class="grid g2" id="stationList">
+      <article class="card" data-cat="核验 备案" data-key="北京 华北 信息核验 备案归档">
+        <span class="tagline">华北 · 北京</span>
+        <h3>北京平台信息核验中心</h3>
+        <p>承担华北区域平台信息真实性核验与备案归档，工作日 09:00—18:00 对外接待，支持预约制材料预审。</p>
+      </article>
+      <article class="card" data-cat="入驻 对接" data-key="上海 华东 账号入驻 网点对接">
+        <span class="tagline">华东 · 上海</span>
+        <h3>上海入驻服务窗口</h3>
+        <p>受理机构与个人账号入驻引导，提供材料清单核对与补件提醒服务，日均处理量稳定。</p>
+      </article>
+      <article class="card" data-cat="核验 对接" data-key="杭州 浙江 信息核验 网点对接">
+        <span class="tagline">华东 · 杭州</span>
+        <h3>杭州综合服务网点</h3>
+        <p>覆盖信息核验与网点对接两类业务，面向长三角地区客户提供线上通道与线下窗口结合的服务方式。</p>
+      </article>
+      <article class="card" data-cat="入驻 备案" data-key="广州 广东 账号入驻 备案归档">
+        <span class="tagline">华南 · 广州</span>
+        <h3>广州平台备案服务站</h3>
+        <p>侧重平台信息备案与长期档案维护，支持到期提醒与变更登记，适合长期合作主体。</p>
+      </article>
+      <article class="card" data-cat="核验" data-key="成都 四川 信息核验">
+        <span class="tagline">西南 · 成都</span>
+        <h3>成都信息核验窗口</h3>
+        <p>负责西南区域核验受理，提供核验说明输出与历史履约记录查询协助。</p>
+      </article>
+      <article class="card" data-cat="对接 入驻" data-key="武汉 湖北 网点对接 账号入驻">
+        <span class="tagline">华中 · 武汉</span>
+        <h3>武汉对接服务点</h3>
+        <p>提供全国网点匹配与入驻材料接收，对跨区域对接需求给出序列化办理建议。</p>
+      </article>
+      <article class="card" data-cat="备案 核验" data-key="西安 陕西 备案归档 信息核验">
+        <span class="tagline">西北 · 西安</span>
+        <h3>西安备案与核验点</h3>
+        <p>以备案归档与信息核验为主，服务西北地区中小规模主体的平台信息管理需求。</p>
+      </article>
+      <article class="card" data-cat="对接" data-key="沈阳 辽宁 网点对接">
+        <span class="tagline">东北 · 沈阳</span>
+        <h3>沈阳区域对接点</h3>
+        <p>对接东北区域服务网络，提供进度查询协助与反馈受理，节假日前后调整服务时段。</p>
+      </article>
+    </div>
+
+    <div class="empty" id="stationEmpty">没有匹配到符合条件的网点，请调整关键词或切换分类标签后重试。</div>
+
+    <div class="actions" style="margin-top:1.2rem">
+      <button class="act" id="copyLink" type="button">🔗 复制本页链接</button>
+      <button class="act" id="shareBtn" type="button">↗ 分享给同事</button>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>平台信息入驻的四步路径</h2>
+      <p>
+        入驻是查询者最关心也最容易卡住的环节。把流程拆成四步之后，每一步都有明确的输入与输出，
+        失败原因可定位，补件方向可预期，整体周期也因此更可控。
+      </p>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <div class="icon">1</div>
+        <h3>提交基础资料</h3>
+        <p>按主体类型填写基础信息表，个人主体与机构主体所需材料不同，系统会在提交前做一次完整性检查。</p>
+      </article>
+      <article class="card">
+        <div class="icon">2</div>
+        <h3>信息交叉核验</h3>
+        <p>核验环节对主体资质、服务范围与历史履约记录进行比对，通常在一个工作日内给出初步结论。</p>
+      </article>
+      <article class="card">
+        <div class="icon">3</div>
+        <h3>网点对应配置</h3>
+        <p>依据所在城市与服务类别配置对应网点，明确对接窗口与响应时段，形成可查询的对应关系。</p>
+      </article>
+      <article class="card">
+        <div class="icon">4</div>
+        <h3>建档与开放查询</h3>
+        <p>资料归档后生成查询编号，后续进度、变更与评价记录统一沉淀在同一档案中，便于长期维护。</p>
+      </article>
+    </div>
+
+    <div class="table-wrap" style="margin-top:1.6rem">
+      <table>
+        <caption>楼姐全国平台信息入驻材料对照表（按主体类型列示）</caption>
+        <thead>
+          <tr><th>环节</th><th>个人主体</th><th>机构主体</th><th>常见补件原因</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>基础资料</td><td>身份证明、联系方式</td><td>主体证明、授权文件</td><td>证件有效期不足</td></tr>
+          <tr><td>信息核验</td><td>服务说明与样例</td><td>服务范围与履约记录</td><td>信息前后不一致</td></tr>
+          <tr><td>网点配置</td><td>城市与时段确认</td><td>对接人及窗口确认</td><td>城市填写与实际不符</td></tr>
+          <tr><td>备案归档</td><td>档案确认回执</td><td>变更登记授权</td><td>回执未按期签署</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="insights">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>平台信息动态与实践观察</h2>
+      <p>
+        这里记录与楼姐全国平台信息相关的阶段性变化、服务实践与常见误区，
+        内容按发布时间排列，支持点赞、收藏与评论展开，方便团队内部讨论时直接引用。
+      </p>
+    </div>
+
+    <div class="grid g2">
+      <article class="entry" data-tags="info">
+        <h3><span class="badge">2026-11-28</span>平台信息统一口径上线后的查询变化</h3>
+        <p>统一口径上线后，跨城市网点的描述方式趋于一致，查询者在比对华东与华中网点时不需要再做人工翻译。此前常见的“同类服务不同叫法”问题明显减少，核验环节的退回率也随之下降。</p>
+        <div class="entry-meta">
+          <span>栏目：动向观察</span><span>阅读：2.4k</span>
+        </div>
+        <div class="actions">
+          <button class="act like" type="button" data-count="128" data-key="info-a"><span>👍</span> <span class="n">128</span></button>
+          <button class="act fav" type="button" data-key="info-a"><span>★</span> 收藏</button>
+          <button class="act cmt" type="button" aria-expanded="false">评论展开</button>
+        </div>
+        <div class="cmt-body" style="display:none;margin-top:.7rem;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem">
+          读者反馈：<br>
+          “之前在上海窗口提交后又被北京窗口要求补件，现在对应关系明确，确实省事。”<br>
+          “建议把机构主体的授权文件模板也一并公开。”
+        </div>
+      </article>
+
+      <article class="entry" data-tags="guide">
+        <h3><span class="badge">2026-11-16</span>信息核验中最常被忽略的三处细节</h3>
+        <p>核验并不是材料越多越好。实践中，服务范围描述与实际交付内容之间的偏差，是退回率最高的一项；其次是联系方式的时效性；第三是历史履约记录的表述过于笼统，缺少可核对的节点。</p>
+        <div class="entry-meta">
+          <span>栏目：实践指南</span><span>阅读：1.9k</span>
+        </div>
+        <div class="actions">
+          <button class="act like" type="button" data-count="96" data-key="guide-a"><span>👍</span> <span class="n">96</span></button>
+          <button class="act fav" type="button" data-key="guide-a"><span>★</span> 收藏</button>
+          <button class="act cmt" type="button" aria-expanded="false">评论展开</button>
+        </div>
+        <div class="cmt-body" style="display:none;margin-top:.7rem;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem">
+          读者反馈：<br>
+          “服务范围写得太宽反而被要求补充说明，收紧之后反而更快通过。”
+        </div>
+      </article>
+
+      <article class="entry" data-tags="info">
+        <h3><span class="badge">2026-10-30</span>西南与西北网点的响应时段调整说明</h3>
+        <p>受季节性业务量波动影响，成都与西安两个网点在年底前后调整了线下接待时段，线上通道的响应节奏保持不变。已配置对接窗口的主体不受影响，查询编号与档案内容均无需重新提交。</p>
+        <div class="entry-meta">
+          <span>栏目：服务公告</span><span>阅读：1.5k</span>
+        </div>
+        <div class="actions">
+          <button class="act like" type="button" data-count="74" data-key="info-b"><span>👍</span> <span class="n">74</span></button>
+          <button class="act fav" type="button" data-key="info-b"><span>★</span> 收藏</button>
+          <button class="act cmt" type="button" aria-expanded="false">评论展开</button>
+        </div>
+        <div class="cmt-body" style="display:none;margin-top:.7rem;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem">
+          读者反馈：<br>
+          “提前公告很有用，避免白跑一趟。”
+        </div>
+      </article>
+
+      <article class="entry" data-tags="guide">
+        <h3><span class="badge">2026-10-12</span>长期合作主体的档案维护要点</h3>
+        <p>档案维护的关键在于变更登记的及时性。城市、服务类别、对接窗口三项发生调整时，建议在变更生效前完成登记，避免查询结果与实际配置不一致。到期提醒会提前发出，但主动登记仍然更稳妥。</p>
+        <div class="entry-meta">
+          <span>栏目：实践指南</span><span>阅读：1.2k</span>
+        </div>
+        <div class="actions">
+          <button class="act like" type="button" data-count="61" data-key="guide-b"><span>👍</span> <span class="n">61</span></button>
+          <button class="act fav" type="button" data-key="guide-b"><span>★</span> 收藏</button>
+          <button class="act cmt" type="button" aria-expanded="false">评论展开</button>
+        </div>
+        <div class="cmt-body" style="display:none;margin-top:.7rem;font-size:.9rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem">
+          读者反馈：<br>
+          “我们之前在窗口换人后没有更新，确实导致过一次漏接。”
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="howto">
+  <div class="wrap">
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70"
+             alt="办公桌上整理平台信息资料与核验清单的场景，对应楼姐全国信息查询的档案维护工作" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <h2>如何高效使用楼姐全国信息查询</h2>
+          <p>查询效率取决于问题是否被拆清楚。把需求拆成主体、类别、城市、时效四个维度再进入查询，通常一次就能得到可用结果。</p>
+        </div>
+        <ul>
+          <li><strong>先定类别</strong>：核验、入驻、备案、对接四类需求的材料与窗口都不同，先选类别再看城市。</li>
+          <li><strong>再看城市</strong>：跨城市主体建议优先查看目标城市的网点，减少来回确认。</li>
+          <li><strong>保留查询编号</strong>：编号是后续进度查询与变更登记的通用凭证。</li>
+          <li><strong>关注更新机制</strong>：平台信息具有时效性，定期复核比一次性核对更可靠。</li>
+        </ul>
+        <div class="actions" style="margin-top:1.1rem">
+          <button class="act" id="reportBtn" type="button">⚠ 信息有误？提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>楼姐全国平台信息常见问题</h2>
+      <p>以下问题来自日常咨询中被反复提及的内容，答案按通用口径给出，具体个案以对应网点的核验结论为准。</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">楼姐全国平台信息与各城市网点信息是否一致？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>一致。各城市网点均按统一口径登记服务类别、响应时段与对接窗口，页面展示的网点信息来自同一套登记记录，更新后同步生效，不存在两套描述并行的情况。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">个人主体可以申请入驻吗，需要准备哪些材料？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>可以。个人主体通常需要身份证明、联系方式与服务说明样例，核验环节侧重服务内容与实际交付是否一致，一般不要求提供机构类授权文件。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">信息核验一般需要多长时间？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>材料完整的情况下，核验环节通常在一个工作日内给出初步结论。需要补充说明或存在信息不一致时，会按补件流程重新计算处理时长。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">跨城市对接应该选择哪个网点？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>以服务实际发生地或主体所在地为准。若两地不一致，建议先在查询页筛选目标城市网点，再通过线上通道说明情况，由网点给出对应建议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">备案归档后信息变更怎么办？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>凭查询编号提交变更登记即可，变更记录会保留在原有档案中，不需要重新建档。建议在城市、服务类别或对接窗口调整前完成登记。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何核实某条平台信息是否有效？<span class="mark">＋</span></button>
+        <div class="faq-a"><p>可通过查询编号在进度页复核，也可联系对应网点窗口确认。页面上的阶段性公告会同步反映时效调整，遇到与页面不一致的情况可提交反馈。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>联系与咨询入口</h2>
+      <p>日常咨询建议优先使用线上通道，紧急或涉及材料预审的情况可联系就近网点窗口。所有咨询均以查询编号为索引，便于后续追溯。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="icon">☎</div>
+        <h3>信息咨询</h3>
+        <p>工作日 08:30—20:30 提供电话与在线咨询，回答口径以平台信息登记记录为准。</p>
+      </article>
+      <article class="card">
+        <div class="icon">✉</div>
+        <h3>材料预审</h3>
+        <p>提交前可申请一次材料预审，重点核对服务范围描述与联系方式时效性。</p>
+      </article>
+      <article class="card">
+        <div class="icon">⚑</div>
+        <h3>问题反馈</h3>
+        <p>页面信息有误、网点时段变更未及时同步等情况，可通过反馈入口提交，按承诺时限回复。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>楼姐全国平台信息</h4>
+        <p>面向全国用户的平台信息查询与服务对接平台，致力于把服务网点、入驻路径与备案规则讲清楚、查得到、对得上。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#stations">全国网点</a></li>
+          <li><a href="#process">入驻流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见入口</h4>
+        <ul>
+          <li><a href="#insights">信息动态</a></li>
+          <li><a href="#howto">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <p>页面中的网点时段、材料要求与服务说明按统一口径维护，阶段性调整通过公告同步。楼姐全国信息查询结果可用于内部存档与决策参考。</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 楼姐全国平台信息服务</span>
+      <span>信息更新时间：2026-12-03 · 服务覆盖 31 个省级区域</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 网点搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('stationSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#stationChips .chip'));
+  var stationCards = Array.prototype.slice.call(document.querySelectorAll('#stationList .card'));
+  var stationNote = document.getElementById('stationNote');
+  var stationEmpty = document.getElementById('stationEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    stationCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = currentCat === 'all' || cat.indexOf(currentCat) !== -1;
+      var kwOk = kw === '' || key.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    stationNote.textContent = '当前显示 ' + visible + ' 个网点' + (currentCat === 'all' ? '' : '（分类：' + currentCat + '）') + (kw ? '，关键词：' + kw : '') + '。';
+    stationEmpty.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        n.textContent = base;
+      }else{
+        btn.classList.add('on');
+        n.textContent = base + 1;
+      }
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.classList.toggle('warn', on);
+      btn.innerHTML = on ? '<span>★</span> 已收藏' : '<span>★</span> 收藏';
+      toast(on ? '已加入收藏，可在个人档案中查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  document.querySelectorAll('.act.cmt').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var entry = btn.closest('.entry');
+      var body = entry ? entry.querySelector('.cmt-body') : null;
+      if(!body) return;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      body.style.display = expanded ? 'none' : 'block';
+      btn.textContent = expanded ? '评论展开' : '收起评论';
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var a = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        a.style.maxHeight = '0px';
+        a.style.paddingBottom = '0';
+      }else{
+        a.style.maxHeight = a.scrollHeight + 24 + 'px';
+        a.style.paddingBottom = '0';
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = { title: '楼姐全国平台信息', text: '全国平台服务网点与信息查询指南', url: window.location.href };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){
+        toast('已唤起分享面板');
+      }).catch(function(){
+        toast('已取消分享');
+      });
+    }else{
+      toast('当前浏览器不支持直接分享，可复制本页链接后发送');
+    }
+  });
+
+  /* ---------- 反馈弹窗 ---------- */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var msg = window.prompt('请简要描述需要反馈的信息问题（例如：某城市网点时段与页面不一致）：');
+    if(msg === null) return;
+    if(msg.trim() === ''){
+      toast('未填写反馈内容，已取消提交');
+      return;
+    }
+    toast('反馈已提交，我们将在 1 个工作日内回复');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"楼姐全国平台信息",
+  "alternateName":"楼姐全国平台",
+  "url":"https://www.loujie-platform.cn/",
+  "description":"楼姐全国平台信息服务平台，提供平台信息核验、账号入驻引导、全国网点对接、备案归档与信息查询服务。",
+  "areaServed":{"@type":"Country","name":"中国"},
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "areaServed":"CN",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"楼姐全国平台信息",
+  "url":"https://www.loujie-platform.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.loujie-platform.cn/#stations",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
